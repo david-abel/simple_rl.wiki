@@ -1,3 +1,3 @@
 Welcome to the simple_rl wiki!
 
-This is currently under development (started November 6th, 2017). Should be done by January 2018.
+The wiki is currently under development (as of April 2018). I'm hoping to have something in place by the end of 2018.
